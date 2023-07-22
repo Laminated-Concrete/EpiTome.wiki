@@ -48,6 +48,8 @@ Via all this experimentation, I worked out the following custom template. It ren
 
 By setting the width, height, texture_width, and texture_height as I have done... I could use any dimension square image. Now the trick was to find what dimensions for the image lined up with what was in-game.
 
+## Figuring out the Image Dimensions
+
 My first attempt came up with an image of 220x200 pixels. But, after adding content I found that Patchouli actually has 2 rendering sizes depending on the client's screen size. We'll call them the large and small rendering sizes.
 
 The small size is what I had worked with. And when my Patchouli interface was in that small size rendering mode, it looked perfect. But when I increased the window size the image was scaled up to match the new large rendering size. This caused my font to look just as wacky as the Minecraft unicode font... which was unacceptable.
