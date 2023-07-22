@@ -2,7 +2,7 @@ I use Patchouli for my in-game guide book. You can find them here: https://githu
 
 Patchouli is a fantastic library and stupidly useful for any kind of mod. But, it does have some failings and limitations that can be disheartening. I was able to find a way through nearly all my blockers, and this is how.
 
-## "Custom Fonts"
+# "Custom Fonts"
 ### The Problem
 By default, Patchouli uses the Minecraft unicode font. It's baked into Minecraft and is solid for readability, but it can look weird at different resolutions because Patchouli upscales the rendering of the text. The upscaling can result in some letters looking thicker than others, and generally messy.
 
