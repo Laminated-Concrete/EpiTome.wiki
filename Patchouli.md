@@ -50,6 +50,8 @@ By setting the width, height, texture_width, and texture_height as I have done..
 
 ## Figuring out the Image Dimensions
 
+My method for figuring out the dimensions was very... primitive. I literally just screenshotted Minecraft and loaded it into Paint.net and determined how many pixels were being used in the designated image area.
+
 My first attempt came up with an image of 220x200 pixels. But, after adding content I found that Patchouli actually has 2 rendering sizes depending on the client's screen size. We'll call them the large and small rendering sizes.
 
 The small size is what I had worked with. And when my Patchouli interface was in that small size rendering mode, it looked perfect. But when I increased the window size the image was scaled up to match the new large rendering size. This caused my font to look just as wacky as the Minecraft unicode font... which was unacceptable.
